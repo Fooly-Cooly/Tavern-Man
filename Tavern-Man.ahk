@@ -1187,6 +1187,11 @@ StopServer() {
 
 ResetServerState() {
     global App
+    DetectHiddenWindows(true)
+    if (App.EmbeddedHwnd && WinExist("ahk_id " App.EmbeddedHwnd)) {
+        WinHide("ahk_id " App.EmbeddedHwnd)
+        WinClose("ahk_id " App.EmbeddedHwnd)
+    }
     if (App.LaunchedPid && ProcessExist(App.LaunchedPid)) {
         try
             ProcessClose(App.LaunchedPid)
