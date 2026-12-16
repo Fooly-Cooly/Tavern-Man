@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- 1. Card Base (Dark squircle backplate) -->
+  <rect x="14" y="14" width="228" height="228" rx="54" ry="54" fill="#14161B" stroke="#252A35" stroke-width="2.5"/>
+
+  <!-- 2. Top Accent Status Pill -->
+  <rect x="92" y="24" width="72" height="7" rx="3.5" fill="#FF3B30"/>
+
+  <!-- 3. Mug Body (No handle) -->
+  <rect x="82" y="96" width="92" height="108" rx="18" fill="#181D26" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 4. Filled Liquid (Accent fill inside glass cavity) -->
+  <rect x="94" y="106" width="68" height="86" rx="8" fill="#FF3B30"/>
+
+  <!-- 5. Vertical Glass Fluting Grooves -->
+  <line x1="114" y1="124" x2="114" y2="176" stroke="#14161B" stroke-width="8" stroke-linecap="round" opacity="0.45"/>
+  <line x1="142" y1="124" x2="142" y2="176" stroke="#14161B" stroke-width="8" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- 6. Billowing Foam Head & Drip -->
+  <path d="M 76 100 C 74 78 90 66 106 70 C 114 54 142 54 150 70 C 166 66 182 78 180 100 Z"
+        fill="#F8FAFC" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="164" y1="100" x2="164" y2="124" stroke="#F8FAFC" stroke-width="12" stroke-linecap="round"/>
+</svg>

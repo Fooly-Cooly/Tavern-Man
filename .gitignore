@@ -1,0 +1,27 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editor & IDE Directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets & Local Configs
+.env
+.env.*
+*.key
+*.pem
+
+# Backups & Temp files
+*.bak
+Bak/
+*.tmp
+*.log
+
+# Build Output
+bin/
