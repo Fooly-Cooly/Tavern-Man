@@ -1,4 +1,5 @@
 ; Tavern-Man — AutoHotkey v2 Configuration & Server Manager for SillyTavern
+; Copyright (C) 2026 Fooly-Cooly
 ; SPDX-License-Identifier: GPL-3.0-or-later
 
 #Requires AutoHotkey v2.0

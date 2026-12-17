@@ -1,7 +1,6 @@
 # Operating System Files
 .DS_Store
 Thumbs.db
-desktop.ini
 ehthumbs.db
 
 # Editor & IDE Directories
@@ -16,10 +15,11 @@ ehthumbs.db
 .env.*
 *.key
 *.pem
+*.ini
 
 # Backups & Temp files
-*.bak
 Bak/
+*.bak
 *.tmp
 *.log
 
